@@ -1,23 +1,38 @@
-# Hi, I'm Aditi 👋
-### QA Automation Engineer | SDET | 5 Years of Experience
+# 📄 Aditi Raul — Resume
 
-I test and automate web applications and APIs, and I build **AI agents that help testers**:
-agents that write test cases, generate Playwright scripts, and fix failing tests.
+**QA Automation Engineer | SDET | 5 Years of Experience**
 
-🔧 **Playwright (TypeScript)** · Selenium (C#) · BDD Cucumber · REST API testing · CI/CD
-🤖 **Agentic AI** · LangGraph · LangChain · RAG (ChromaDB) · Playwright MCP · Claude Code · Cursor AI
+👉 **[View / Download my Resume (PDF)](AditiRaul_QAEngineer_5YOE_ATS.pdf)**
 
-## 🚀 Featured Projects
+---
 
-| Project | What it does | Tech |
-| --- | --- | --- |
-| [AI Test Case Generator Agent](https://github.com/aditiraul23/ai-testcase-generator-agent) | Turns a requirement into validated test cases (happy path, error, boundary) with RAG, memory and a human review step, exported to CSV | Python, LangGraph, LangChain, ChromaDB, Groq |
-| [Markdown-Driven QA Agents](https://github.com/aditiraul23/markdown-qa-agents) | Two no-code agents: one writes test cases, one explores a live site with Playwright MCP and writes Page Object Model tests, then runs and fixes them | Claude Code Skills, Cursor Rules, Playwright MCP |
+## 👩‍💻 About Me
 
-## 💼 What I Do
-- UI, API and end-to-end test automation with Playwright and Selenium, using Page Object Model
-- Functional, regression, smoke and integration testing in Agile teams
-- Fixing flaky tests and improving CI/CD pipeline reliability
-- Automation bots that cut repetitive manual work
+QA Automation Engineer and SDET with 5 years of experience in manual testing, test automation,
+API testing and the Software Testing Life Cycle (STLC) in Agile teams. I build stable UI and API
+automation with Playwright and Selenium, and I use Generative AI and Agentic AI to speed up
+test design and automation.
 
-📄 [Resume](https://github.com/aditiraul23/Portfolio/blob/main/AditiRaul_QAEngineer_5YOE_ATS.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/aditi-raul-7464321b8) · ✉️ aditiraul447@gmail.com
+## 🧰 Skills
+
+| Area | Skills |
+| --- | --- |
+| **Test Automation** | Playwright (TypeScript), Selenium WebDriver (C#), NUnit, BDD Cucumber, Page Object Model |
+| **API Testing** | REST API testing, Playwright API automation, Postman |
+| **Testing Types** | Functional, Regression, Smoke, Sanity, Integration, UI, End-to-End |
+| **AI & Agentic AI** | LangChain, LangGraph, RAG, ChromaDB, LLM integration, Prompt Engineering, Claude Code, Cursor AI, Playwright MCP |
+| **Languages** | TypeScript, C#, Python (Basics), SQL (Basic Queries) |
+| **DevOps & Tools** | Git, GitLab, CI/CD, Jira, Azure DevOps |
+| **Methodologies** | Agile, Scrum, STLC, Defect Life Cycle |
+
+## 🏆 Certifications & Achievements
+
+- Infosys Certified SDET Professional
+- Infosys Certified Generative AI Professional
+- Infosys INSTA Award (3 times) for test automation and quality engineering
+
+## 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/aditi-raul-7464321b8](https://www.linkedin.com/in/aditi-raul-7464321b8)
+- **Email:** aditiraul447@gmail.com
+- **Location:** Mysore, India
